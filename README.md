@@ -65,7 +65,7 @@
  
 ## Inicio rápido
  
-1. Copia las reglas del estilo en el contexto del asistente: proyecto, instrucciones personalizadas o primer mensaje de la conversación.
+1. Copia el contenido de [`SKILL.MD`](https://github.com/Aitor2010aitor/IMASKILLLCRAFT/blob/main/SKILL.MD) en el contexto del asistente: proyecto, instrucciones personalizadas o primer mensaje de la conversación.
 2. Pide la imagen indicando el tema:
  
    > Crea una imagen de un faro en un acantilado en estilo IMASKILLLCRAFT.
